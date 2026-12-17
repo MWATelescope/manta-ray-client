@@ -1,4 +1,9 @@
-# Manta-ray Client (MWA ASVO Command Line Client)
+# manta-ray Client (DEPRECATED MWA ASVO Command Line Client)
+
+> **WARNING**: `manta-ray-client` is no longer being updated, and in early 2027 will no longer function. Users are requested to use the giant-squid command line tool and Python/Rust library to interact with MWA ASVO.
+>
+> See:
+> * [giant-squid github repository README](https://github.com/MWATelescope/giant-squid/blob/main/README.md)
 
 ## Description
 
